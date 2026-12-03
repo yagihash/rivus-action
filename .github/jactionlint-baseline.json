@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "file": ".github/workflows/ci.yml",
+      "rule": "pipeline-without-pipefail",
+      "fingerprint": "2ad520f5b779a2e1",
+      "context": "97bd15a0087c0577",
+      "occurrence": 0,
+      "message": "failure of \"rivus\" is hidden in the pipeline \"rivus sites -lang dart -C dart-project | grep 'dart:io#Proce...\" because the default shell runs \"bash -e {0}\" without pipefail. add \"set -o pipefail\" before the pipeline or use \"shell: bash\", which runs with pipefail"
+    },
+    {
+      "file": ".github/workflows/ci.yml",
+      "rule": "pipeline-without-pipefail",
+      "fingerprint": "fd346bf126b6a5c8",
+      "context": "d0122f06f5ec0cb5",
+      "occurrence": 0,
+      "message": "failure of \"rivus\" is hidden in the pipeline \"rivus sites -lang rust \\\"${flags[@]}\\\" -C rust-project | grep ...\" because the default shell runs \"bash -e {0}\" without pipefail. add \"set -o pipefail\" before the pipeline or use \"shell: bash\", which runs with pipefail"
+    },
+    {
+      "file": ".github/workflows/update-readme-pins.yml",
+      "rule": "concurrency-limits",
+      "fingerprint": "6eaa2683f9e326be",
+      "context": "081b2e27040f94d3",
+      "occurrence": 0,
+      "message": "workflow has no \"concurrency:\", so every run of it executes at the same time even when a newer run is started while one is running (it runs for release events). add a top-level \"concurrency:\" with a \"group:\" and \"cancel-in-progress: false\", so that a new run waits for the running release or deployment to finish instead of cancelling it. a newer run that is waiting replaces an older one that is waiting, so add \"queue: max\" when no release may be skipped"
+    }
+  ]
+}
