@@ -131,6 +131,7 @@ jobs:
           command -v rivus-dart
 
       - name: Verify the Dart extractor runs
+        shell: bash
         run: |
           mkdir -p dart-project/lib
           printf 'name: demo\nenvironment:\n  sdk: ^3.8.0\n' > dart-project/pubspec.yaml
@@ -173,6 +174,7 @@ jobs:
           rust: true
 
       - name: Verify the Rust extractor runs
+        shell: bash
         run: |
           cargo new --quiet --bin rust-project
           printf 'use std::process::Command;\nfn main() {\n    let a: Vec<String> = std::env::args().collect();\n    Command::new("sh").arg("-c").arg(&a[1]).status().unwrap();\n}\n' > rust-project/src/main.rs
