@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.0.3](https://github.com/yagihash/rivus-action/compare/v0.0.2...v0.0.3) - 2026-12-04
+
+### Dependencies
+- chore: check-actions-security を v0.3.0 に更新する by @yagihash in https://github.com/yagihash/rivus-action/pull/20
+
 ## [v0.0.2](https://github.com/yagihash/rivus-action/compare/v0.0.1...v0.0.2) - 2026-11-25
 
 ## [v0.0.1](https://github.com/yagihash/rivus-action/commits/v0.0.1) - 2026-11-24
