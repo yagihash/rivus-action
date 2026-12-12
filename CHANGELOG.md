@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.0.4](https://github.com/yagihash/rivus-action/compare/v0.0.3...v0.0.4) - 2026-12-12
+
+### Other changes
+- ci: list uncategorized changes under Other changes by @yagihash in https://github.com/yagihash/rivus-action/pull/24
+
 ## [v0.0.3](https://github.com/yagihash/rivus-action/compare/v0.0.2...v0.0.3) - 2026-12-09
 
 ### Dependencies
