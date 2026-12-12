@@ -60,7 +60,7 @@ jobs:
       # Created through the API with the token of the GitHub App, so that GitHub signs it (Verified). A commit made with git here would be unsigned.
       - name: Create a signed commit on main
         if: steps.diff.outputs.changed == 'true'
-        uses: yagihash/actions/signed-commit@75a36e929a30f99149784465dcdf9d33ab01a120 # v0.0.4
+        uses: yagihash/actions/signed-commit@9523f466327c0906d3401ad46cb5c20ff6d75ab6 # v0.3.0
         with:
           token: ${{ steps.token.outputs.token }}
           branch: main
