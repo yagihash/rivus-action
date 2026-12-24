@@ -19,7 +19,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: yagihash/rivus-action@48b3eb3ad0a6ac6e52ef63b7987bc7adbbc97d39 # v0.0.3
+      - uses: yagihash/rivus-action@1292b5d46bb6cebe7db3060de2905ea2c80f6358 # v0.0.4
         with:
           version: v0.0.19 # omit to install the latest release
 
@@ -29,9 +29,9 @@ jobs:
 To analyze Dart, set up the Dart SDK first and enable `dart`:
 
 ```yaml
-      - uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b # v1.8.2
+      - uses: dart-lang/setup-dart@cee4e449d4fea02e63936d7de06aebedcd436e91 # v1.9.0
 
-      - uses: yagihash/rivus-action@48b3eb3ad0a6ac6e52ef63b7987bc7adbbc97d39 # v0.0.3
+      - uses: yagihash/rivus-action@1292b5d46bb6cebe7db3060de2905ea2c80f6358 # v0.0.4
         with:
           version: v0.0.19
           dart: true
@@ -42,7 +42,7 @@ To analyze Dart, set up the Dart SDK first and enable `dart`:
 To analyze Rust, enable `rust` (rustup is needed; GitHub-hosted runners have it):
 
 ```yaml
-      - uses: yagihash/rivus-action@48b3eb3ad0a6ac6e52ef63b7987bc7adbbc97d39 # v0.0.3
+      - uses: yagihash/rivus-action@1292b5d46bb6cebe7db3060de2905ea2c80f6358 # v0.0.4
         with:
           version: v0.0.19
           rust: true
