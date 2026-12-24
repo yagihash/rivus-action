@@ -1,5 +1,27 @@
 # Changelog
 
+## [v0.0.4](https://github.com/yagihash/rivus-action/compare/v0.0.3...v0.0.4) - 2026-12-24
+
+### Dependencies
+- chore(deps): update dependency yagihash/rivus to v0.1.14 by @renovate[bot] in https://github.com/yagihash/rivus-action/pull/28
+- chore(deps): update github actions by @renovate[bot] in https://github.com/yagihash/rivus-action/pull/27
+- chore(deps): update yagihash/actions action to v0.4.0 by @renovate[bot] in https://github.com/yagihash/rivus-action/pull/30
+- chore(deps): update dependency yagihash/rivus to v0.2.0 by @renovate[bot] in https://github.com/yagihash/rivus-action/pull/29
+- chore(deps): update dependency yagihash/rivus to v0.2.1 by @renovate[bot] in https://github.com/yagihash/rivus-action/pull/31
+- chore(deps): update dependency yagihash/rivus to v0.3.0 by @renovate[bot] in https://github.com/yagihash/rivus-action/pull/34
+- chore(deps): update dependency yagihash/rivus to v0.4.0 by @renovate[bot] in https://github.com/yagihash/rivus-action/pull/35
+- chore(deps): update dependency yagihash/rivus to v0.4.1 by @renovate[bot] in https://github.com/yagihash/rivus-action/pull/36
+- chore(deps): update dependency yagihash/rivus to v0.4.2 by @renovate[bot] in https://github.com/yagihash/rivus-action/pull/37
+- chore(deps): update dependency yagihash/rivus to v0.4.3 by @renovate[bot] in https://github.com/yagihash/rivus-action/pull/38
+- chore(deps): update dependency yagihash/rivus to v0.4.5 by @renovate[bot] in https://github.com/yagihash/rivus-action/pull/39
+- chore(deps): update dependency yagihash/rivus to v0.4.6 by @renovate[bot] in https://github.com/yagihash/rivus-action/pull/40
+- chore(deps): update dart-lang/setup-dart action to v1.9.0 by @renovate[bot] in https://github.com/yagihash/rivus-action/pull/41
+### Other changes
+- ci: list uncategorized changes under Other changes by @yagihash in https://github.com/yagihash/rivus-action/pull/24
+- ci: follow the rename of jactionlint to arbitre by @yagihash in https://github.com/yagihash/rivus-action/pull/26
+- Remove cicd-sensor/cicd-sensor-action by @yagihash in https://github.com/yagihash/rivus-action/pull/32
+- chore(renovate): drop the custom manager now in the shared preset by @yagihash in https://github.com/yagihash/rivus-action/pull/33
+
 ## [v0.0.3](https://github.com/yagihash/rivus-action/compare/v0.0.2...v0.0.3) - 2026-12-09
 
 ### Dependencies
