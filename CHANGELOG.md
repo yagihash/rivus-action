@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.0.5](https://github.com/yagihash/rivus-action/compare/v0.0.4...v0.0.5) - 2026-12-26
+
+### Dependencies
+- chore(deps): update dependency yagihash/rivus to v0.4.7 by @renovate[bot] in https://github.com/yagihash/rivus-action/pull/42
+- chore(deps): update songmu/tagpr action to v1.22.1 by @renovate[bot] in https://github.com/yagihash/rivus-action/pull/44
+
 ## [v0.0.4](https://github.com/yagihash/rivus-action/compare/v0.0.3...v0.0.4) - 2026-12-24
 
 ### Dependencies
