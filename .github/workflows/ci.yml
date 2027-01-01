@@ -26,7 +26,7 @@ jobs:
   # Which of the jobs that run the action have to run (`test`, `test-rust`). A pull request is judged by the files that it changes: the action itself
   # (action.yml, setup.sh) and this workflow. A push to main and a run by hand run everything.
   changes:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.PUMI_SMALL_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 5
     permissions:
       contents: read
@@ -53,7 +53,7 @@ jobs:
               - '.github/workflows/ci.yml'
 
   shellcheck:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.PUMI_SMALL_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 10
     permissions:
       contents: read
@@ -184,7 +184,7 @@ jobs:
 
   # Every `uses:` of the workflows and action.yml is pinned to a full commit SHA with a version comment.
   pinact:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.PUMI_SMALL_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 15
     permissions:
       contents: read
@@ -218,7 +218,7 @@ jobs:
   ci-ok:
     if: always()
     needs: [changes, shellcheck, check-actions-security, test, test-rust, pinact]
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.PUMI_SMALL_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 5
     permissions: {}
     steps:
